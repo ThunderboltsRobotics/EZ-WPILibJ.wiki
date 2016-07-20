@@ -1,4 +1,5 @@
 ## Migrating from Iterative
+### Main class
 Somewhere in your project, there will be a class (called `Robot` by default) that `extends IterativeRobot`. In this class, among other things, there may be various methods:
 - `robotInit()`
 - `disabledInit()` and `disabledPeriodic()`
@@ -15,6 +16,7 @@ To start, change `extends IterativeRobot` to `extends BetterRobot` (you may have
 
 ...and they get run by the FMS (or DS, locally) in the same way.
 
+### Motors
 Next, motors. WPILibJ's motor controller classes are overflowing with methods, and you need to know how the motors are plugged in. To fix this, find where you've got one of:
 - `Jaguar `someName` = new Jaguar(`someNumber`);`
 - `SD540 `someName` = new SD540(`someNumber`);`
@@ -30,4 +32,9 @@ Using CAN, not PWM? Replace any of:
 - `CANJaguar `someName` = new CANJaguar(`someNumber`);`
 - `CANTalon `someName` = new CANTalon(`someNumber`);`
 
-...with `MotorController `someName` = new MotorController(new RioCANID(`someNumber`), MotorControllerType.`someType`);`. Here, the CAN ID is an object instead of an enum because the IDs aren't limited to 0-9.
+...with `MotorController `someName` = new MotorController(new RioCANID(`someNumber`), MotorControllerType.`someType`);` (the type must be Jaguar or TalonSRX). Here, the CAN ID is an object instead of an enum because the IDs aren't limited to 0-9.
+
+These MotorController objects have a few simple methods:
+- `.setSpeed()`, to 'write' the desired value;
+- `.reverse()`, to reverse (put a - in front of it) — note that reversing it twice makes it go forward as expected;
+- `.isReversed()`, to see if it's reversed or not.
