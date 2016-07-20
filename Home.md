@@ -1,6 +1,5 @@
-# EZ-WPILibJ — Because it should be easy
-
-## Getting Started
+## EZ-WPILibJ — Because it should be easy
+### Getting Started
 - New to FRC programming? Start here.
 - Already started?
  - Iterative/loop-based (extends `IterativeRobot` or `SampleRobot`)? Start here.
