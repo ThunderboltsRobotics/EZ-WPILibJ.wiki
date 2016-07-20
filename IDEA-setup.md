@@ -10,6 +10,9 @@ Next, if you don't have IDEA installed already, visit the [download page for IDE
 
 Running said `idea.sh` script will open IDEA in the graphical environment. Configuring IDEA is fairly self-explanatory, so all that's left is to configure the global libraries.
 
-One final note regarding memory: The initial, max, etc. memory parameters used by IDEA's JVM instance are in `.../bin/idea64.vmoptions` (x86_64) or `.../bin/idea.vmoptions` (x86). Regardless of project, robot or otherwise, 1 GiB is more than enough memory to handle the various code completion and analysis features. Unless you've tinkered with VM arguments before, it's probably not necessary to modify them.
+Note: The initial, max, etc. memory parameters used by IDEA's JVM instance are in `.../bin/idea64.vmoptions` (x86_64) or `.../bin/idea.vmoptions` (x86). Regardless of project, robot or otherwise, 1 GiB is more than enough memory to handle the various code completion and analysis features. Unless you've tinkered with VM arguments before, it's probably not necessary to modify them.
+
+### .desktop file (graphical program shortcut)
+On Ubuntu, IDEA's first-run config asks for a root password to install itself under `/usr/share/applications`, allowing Unity's Launcher/Dash to run it. Upon reboot, it can be found by searching for "IDEA".
 
 ## Platform-independant: Libraries
