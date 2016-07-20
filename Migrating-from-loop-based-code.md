@@ -1,4 +1,7 @@
 ## Migrating from Iterative
+### Refactor package (Optional)
+The package name `org.usfirst.frc.teamXXXX` no longer reflects the FIRST website. This API uses `org.firstinspires.frc.framework.*` and recommends `org.firstinspires.frc._XXXX` (where XXXX is your team number) for teams.
+
 ### Main class
 Somewhere in your project, there will be a class (called `Robot` by default) that `extends IterativeRobot`. In this class, among other things, there may be various methods:
 - `robotInit()`
