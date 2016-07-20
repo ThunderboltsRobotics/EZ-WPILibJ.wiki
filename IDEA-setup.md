@@ -1,0 +1,13 @@
+## Linux — Debian, including Ubuntu and other distros
+
+### JDK
+Start by installing the Java Development Kit through Aptitude, if it isn't already installed (v8 is the latest stable version at time of writing): `root@host:~# aptitude install openjdk-8-jdk`.
+
+### IDEA
+Next, if you don't have IDEA installed already, visit the [download page for IDEA](https://www.jetbrains.com/idea/#chooseYourEdition) on the JetBrains website. Feel free to buy the Ultimate Edition, but the free Community Edition has more than enough tools for FRC Java development. Decompress the .tar.gz archive in a program folder, `/usr/local/bin/intellij-idea` for example, and set two files as executable:
+- `root@host:/usr/local/bin/intellij-idea# chmod +x ./bin/fsnotifier64` (or `./bin/fsnotifier` on x86 arch)
+- `root@host:/usr/local/bin/intellij-idea# chmod +x ./bin/idea.sh`
+
+Running said `idea.sh` script will open IDEA in the graphical environment. Configuring IDEA is fairly self-explanatory, so all that's left is to configure the global libraries.
+
+## Platform-independant: Libraries
