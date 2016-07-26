@@ -13,3 +13,5 @@ public void testStart() {}
 public void testLoop() {}
 ```
 These methods are where you put the code you'd like to have run during the various match phases: disabled, autonomous, teleoperated, and test (off the field).
+
+Optionally, create a subpackage for your various routines: `org.firstinspires.frc._XXXX.routines` or similar.
