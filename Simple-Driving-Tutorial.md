@@ -15,3 +15,12 @@ public void testLoop() {}
 These methods are where you put the code you'd like to have run during the various match phases: disabled, autonomous, teleoperated, and test (off the field).
 
 Optionally, create a subpackage for your various routines: `org.firstinspires.frc._XXXX.routines` or similar.
+
+## Hardware setup
+Create a new class `Hardware` (either in its own file or as a subclass of `RobotMain`). This class should contain all your hardware, to be statically referenced by the rest of your codebase.
+### Motors / Speed Controllers / Motor Controllers
+Motors are controlled by instances of MotorController. Add:  
+`private static final MotorController `name` = new MotorController(`p`, `t`);`  
+where name is the variable name; p is either a `RioHWPort` enum (for PWM-wired controllers) or an instance of `RioCANID` (for CAN-wired controllers); and t is a `MotorControllerType` enum. For example:  
+`private static final MotorController leftDrive = new MotorController(RioHWPort.PWM_0, MotorControllerType.TalonSR);`  
+for a motor controlled by a TalonSR wired into PWM port #0 on the Rio.
