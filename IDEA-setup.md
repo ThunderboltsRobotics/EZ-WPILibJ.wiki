@@ -1,4 +1,4 @@
-## Linux — Debian, including Ubuntu and other distros
+## Linux — Debian, including Ubuntu and other derivatives
 
 ### JDK
 Start by installing the Java Development Kit through Aptitude, if it isn't already installed (v8 is the latest stable version at time of writing): `root@host:~# aptitude install openjdk-8-jdk`.
@@ -15,4 +15,8 @@ Note: The initial, max, etc. memory parameters used by IDEA's JVM instance are i
 ### .desktop file (graphical program shortcut)
 On Ubuntu, IDEA's first-run config asks for a root password to install itself under `/usr/share/applications`, allowing Unity's Launcher/Dash to run it. Upon reboot, it can be found by searching for "IDEA".
 
-## Platform-independant: Libraries
+## Platform-independent: Deploying with IDEA
+Note: skip to the 'Libraries' section if you have a developer using Eclipse on your team.
+The official deploying script is currently only available for Eclipse, so FRC Team 5333 has created the [GradleRIO](https://github.com/Open-RIO/GradleRIO) repository to host their Gradle scripts. A tutorial for installing them can be found in the README.md file of that repo.
+
+## Platform-independent: Libraries
